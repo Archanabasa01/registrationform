@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institute Registration Form</title>
+</head>
+<body>
+
+    <h1>STUDENT REGISTRATION FORM TO JOIN AN INSTITUTE</h1>
+
+    <form >
+
+        <!-- Student Details -->
+        <h3>Student Details</h3>
+
+        <label>Student Name:</label><br>
+        <input type="text" placeholder="Enter your name" required autofocus><br><br>
+
+        <label>Email ID:</label><br>
+        <input type="email" value="@gmail.com"><br><br>
+
+        <label>Password:</label><br>
+        <input type="password"><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" min="10" max="100"><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date"><br><br>
+
+        <label>Preferred Class Time:</label><br>
+        <input type="time"><br><br>
+
+        <!-- Gender -->
+        <h3>Gender</h3>
+        <input type="radio" name="gender"> Male<br>
+        <input type="radio" name="gender"> Female<br><br>
+
+        <!-- Course Details -->
+        <h3>Course Details</h3>
+
+        <label>Select Course:</label><br>
+        <select>
+            <option value="">Select</option>
+            <option value="Java full stack">JFS</option>
+            <option value="Python full stack">PFS</option>
+            <option value="Data analyst">Data analyst</option>
+        </select><br><br>
+
+        <label>Skill Level:</label><br>
+        <input type="range"><br><br>
+
+        <!-- Documents -->
+        <h3>Upload Documents</h3>
+        <input type="file"><br><br>
+
+        <!-- Additional Information -->
+        <h3>Additional Information</h3>
+
+        <textarea placeholder="Enter your address or message"></textarea><br><br>
+
+        <input type="checkbox"> I agree to institute rules & regulations<br><br>
+
+        <!-- Extra Input Attributes -->
+        <h3>Validation Fields</h3>
+
+        <input type="text" minlength="4" placeholder="Min 4 characters"><br><br>
+
+        <input type="text" maxlength="4" placeholder="Max 4 characters"><br><br>
+
+        <input type="text" value="abc@gmail.com" readonly><br><br>
+
+        <input type="number" placeholder="phone number"><br><br>
+
+        <!-- Buttons -->
+        <h3>Actions</h3>
+
+        <input type="submit" value="Register">
+        <input type="reset">
+        <input type="button" value="Help">
+        <input type="submit" value="Disabled" disabled>
+
+    </form>
+
+</body>
+</html>
